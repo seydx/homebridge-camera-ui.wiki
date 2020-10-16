@@ -1,6 +1,6 @@
 ## Generate self-signed certificate for SSL enabled UI
 
-1. Download cameraui_server.cnf located in the "misc" folder and edit "commonName" and "alt_names"
+1. Download cameraui_server.cnf located in the ["misc"](https://github.com/SeydX/homebridge-camera-ui/tree/master/misc) folder and edit "commonName" and "alt_names"
 
 2. Open terminal and navigate to the directory where the .cnf file is located
 
