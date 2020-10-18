@@ -41,8 +41,7 @@ Below you can see a full config.json with two cameras.
             },
             "options": {
                 "videoProcessor": "ffmpeg",
-                "interfaceName": "eth0",
-                "ffmpegExecPath": "/usr/bin/ffmpeg"
+                "interfaceName": "eth0"
             },
             "cameras": [
                 {
