@@ -23,5 +23,7 @@ Sidebar
 
 - [[FAQ]]
 
+- [[Debug]]
+
 - Developer
   - [[Languages]]
