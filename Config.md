@@ -118,5 +118,3 @@ For the User interface, only few things are required to run correctly.
 | debug      |          |  Additional logging | false | true/false
 | reset      |          |  Resetting master credentials | false | true/false 
 | language   |          |  Language of the User Interface | auto | auto/de/en
-
-
