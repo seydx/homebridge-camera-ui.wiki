@@ -1,3 +1,4 @@
 Sidebar
 
-- [[Installation]]
+- Installation
+  - [[Installation]]
