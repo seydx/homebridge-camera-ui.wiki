@@ -9,7 +9,6 @@ Sidebar
     - [[MQTT]]
     - [[HTTP]]
     - [[Cameras]]
-  - [[Start]]
 
 - Automation
   - [[MQTT]]
