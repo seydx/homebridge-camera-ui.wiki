@@ -18,8 +18,7 @@ Sidebar
   - [[MQTT]]
   - [[HTTP]]
 
-- FFmpeg
-  - [[Installation]]
+- [[FFmpeg]]
 
 - [[FAQ]]
 
