@@ -11,9 +11,6 @@ Sidebar
     - [[Cameras]]
   - [[Start]]
 
-- Interface
-  - [[SSL]]
-
 - Automation
   - [[MQTT]]
   - [[HTTP]]
