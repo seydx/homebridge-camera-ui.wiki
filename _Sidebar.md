@@ -3,12 +3,12 @@ Sidebar
 - First steps
   - [[Installation]]
   - [[Config]]
-    - [[Interface]]
-    - [[Options]]
+    - [[Interface Config]]
+    - [[Options Config]]
     - [[SSL Config]]
-    - [[MQTT]]
-    - [[HTTP]]
-    - [[Cameras]]
+    - [[MQTT Config]]
+    - [[HTTP Config]]
+    - [[Cameras Config]]
 
 - Automation
   - [[MQTT]]
