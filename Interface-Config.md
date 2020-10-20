@@ -1,15 +1,13 @@
 **Example:**
 
 ```
-{
-  "platform": "CameraUI",
-  "name": "CameraUI",
-  "port": 8181,
-  "auth": "form",
-  "debug": true,
-  "reset": false,
-  "language": "auto"
-}
+"platform": "CameraUI",
+"name": "CameraUI",
+"port": 8181,
+"auth": "form",
+"debug": true,
+"reset": false,
+"language": "auto"
 ```
 
 #### General
