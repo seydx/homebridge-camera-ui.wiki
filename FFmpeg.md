@@ -1,3 +1,5 @@
+The plugin comes with ffmpeg-for-homebridge which ensures that the right FFmpeg is automatically installed for the system. It can happen that the installation fails. In this case read on below.
+
 ## Mac OS
 
 To install this utility on OS X, just head over to [ffmpeg.org](https://www.ffmpeg.org/download.html#build-mac), download the release relative to your Macs architecture. Then put the application into an accessible directory and run it from command line. Another way is using HomeBrew
