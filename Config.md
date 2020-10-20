@@ -17,13 +17,13 @@ I recommend everyone to install the homebridge interface ([homebridge-config-ui-
     "platforms": [
         {
             "name": "CameraUI",
-            "port": 3333,
+            "port": 8181,
             "auth": "form",
-            "debug": true,
+            "debug": false,
             "reset": false,
             "language": "auto",
             "mqtt": {
-                "active": true,
+                "active": false,
                 "host": "192.168.178.123",
                 "port": 1883,
                 "topic": "homebridge/motion",
