@@ -24,5 +24,4 @@ Sidebar
 
 - [[Debug]]
 
-- Developer
-  - [[Languages]]
+- [[Languages]]
