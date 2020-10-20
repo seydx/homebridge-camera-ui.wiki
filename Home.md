@@ -1,3 +1,5 @@
+## Welcome
+
 Welcome to the **camera.ui** wiki!
 
 <img src="https://github.com/SeydX/homebridge-camera-ui/blob/master/app/public/images/web/logo_transparent-256.png" align="right" alt="camera.ui">
@@ -6,4 +8,30 @@ camera.ui is a homebridge plugin for RTSP cameras with motion detection support,
 
 The interface is currently available in two languages (DE/EN). If your preferred language is not included, you can easily add the translation to your language. Please read the [languages](https://github.com/SeydX/homebridge-camera-ui/wiki/Languages) Wiki
 
-Next: [Installation](https://github.com/SeydX/homebridge-camera-ui/wiki/Installation)
+## Table of content
+
+- First steps
+  - [[Installation]]
+  - [[Config]]
+    - [[Interface]]
+    - [[Options]]
+    - [[SSL]]
+    - [[MQTT]]
+    - [[HTTP]]
+    - [[Cameras]]
+  - [[Start]]
+
+- Interface
+  - [[SSL]]
+
+- Automation
+  - [[MQTT]]
+  - [[HTTP]]
+
+- [[FFmpeg]]
+
+- [[FAQ]]
+
+- [[Debug]]
+
+- [[Languages]]
