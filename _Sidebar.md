@@ -15,6 +15,8 @@ Sidebar
   - [[MQTT]]
   - [[HTTP]]
 
+- [[SSL]]
+
 - [[FFmpeg]]
 
 - [[FAQ]]
