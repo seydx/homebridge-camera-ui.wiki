@@ -5,7 +5,7 @@ Sidebar
   - [[Config]]
     - [[Interface]]
     - [[Options]]
-    - [[SSL]]
+    - [[SSL Config]]
     - [[MQTT]]
     - [[HTTP]]
     - [[Cameras]]
