@@ -9,7 +9,7 @@ Sidebar
   - [[HTTP Config]]
   - [[Cameras Config]]
 
-- Automation
+- [[Automation]]
   - [[MQTT]]
   - [[HTTP]]
 
