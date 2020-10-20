@@ -1,6 +1,6 @@
 I recommend everyone to install the homebridge interface ([homebridge-config-ui-x](https://github.com/oznu/homebridge-config-ui-x)) and then configure this plugin over it.
 
-Previous: [Installation](https://github.com/SeydX/homebridge-camera-ui/Installation)
+Previous: [Installation](https://github.com/SeydX/homebridge-camera-ui/wiki/Installation)
 
 Next: [Interface](https://github.com/SeydX/homebridge-camera-ui/wiki/Interface)
 
