@@ -1,9 +1,5 @@
 I recommend everyone to install the homebridge interface ([homebridge-config-ui-x](https://github.com/oznu/homebridge-config-ui-x)) and then configure this plugin over it.
 
-Previous: [[Installation]]
-
-Next: [[Interface Config]]
-
 ## Example config with two cameras
 
 ```
