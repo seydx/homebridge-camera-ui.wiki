@@ -7,9 +7,10 @@
 "name": "CameraUI",
 "port": 8181,
 "auth": "form",
-"debug": true,
+"debug": false,
 "reset": false,
-"language": "auto"
+"language": "auto",
+"theme": "auto"
 ```
 
 #### General
@@ -23,3 +24,4 @@
 | debug      |          |  Additional logging | false | true/false
 | reset      |          |  Resetting master credentials | false | true/false 
 | language   |          |  Language of the User Interface | auto | auto/de/en
+| theme      |          |  Theme for the UI | auto | 
