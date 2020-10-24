@@ -10,8 +10,10 @@ Sidebar
   - [[Cameras Config]]
 
 - [[Automation]]
-  - [[MQTT]]
-  - [[HTTP]]
+  - [Switch-based Automation](https://sunoo.github.io/homebridge-camera-ffmpeg/automation/switch.html)
+  - [MQTT-based Automation](https://sunoo.github.io/homebridge-camera-ffmpeg/automation/mqtt.html)
+  - [HTTP-based Automation](https://sunoo.github.io/homebridge-camera-ffmpeg/automation/http.html)
+  - [[Helper Plugins]]
 
 - [[SSL]]
 
