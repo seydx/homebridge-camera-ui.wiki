@@ -23,5 +23,5 @@
 | auth       |    X     |  Authentication | form | form/none
 | debug      |          |  Additional logging | false | true/false
 | reset      |          |  Resetting master credentials | false | true/false 
-| language   |          |  Language of the User Interface | auto | auto/de/en
-| theme      |          |  Theme for the UI | auto | 
+| language   |          |  Language of the User Interface | auto | auto/de/en/nl
+| theme      |          |  Theme for the UI | auto | auto, light-pink, light-blue, light-yellow, light-green, light-gray, dark-pink, dark-blue, dark-yellow, dark-green, dark-gray
