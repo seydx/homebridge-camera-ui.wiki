@@ -23,12 +23,27 @@
       "maxFPS": 30,
       "socketPort": 8100,
       "debug": false
+    },
+    "mqtt": {
+      "motionTopic": "sricam/motion",
+      "motionMessage": "ON",
+      "motionResetTopic": "sricam/motion",
+      "motionResetMessage": "OFF"
+    }
+    "rekognition": {
+      "active": true,
+      "confidence": 90,
+      "labels": [
+        "Human",
+        "Face",
+        "Person"
+      ]
     }
   }
 ]
 ```
 
-#### General
+## General
 
 | Attributes | Required | Usage | Default | Options |
 |------------|----------|-------|---------|---------|
@@ -43,7 +58,7 @@
 | unbridge |          | Bridged cameras can cause slowdowns of the entire Homebridge instance. If unbridged, the camera will need to be added to HomeKit manually. | false | true/false
 
 
-#### videoConfig
+## videoConfig
 
 | Attributes | Required | Usage | Default | Options |
 |------------|----------|-------|---------|---------|
@@ -65,3 +80,23 @@
 | encoderOptions |          | Options to be passed to the video encoder. | -preset ultrafast -tune zerolatency 
 | debug |          | Includes debugging output from the main FFmpeg process in the Homebridge log. | false | true/false  
 | debugReturn |          | Includes debugging output from the FFmpeg used for return audio in the Homebridge log. | false | true/false  
+
+
+## mqtt
+
+| Attributes | Required | Usage | Default | Options |
+|------------|----------|-------|---------|---------|
+| motionTopic |         | The MQTT topic to watch for motion alerts. The topic (prefix/suffix) should be unique, it will be used to assign the motion detected message to the desired camera.
+| motionMessage |       | The message to watch for to trigger motion alerts.
+| motionResetTopic |    | The MQTT topic to watch for motion resets. The topic (prefix/suffix) should be unique, it will be used to assign the reset motion message to the desired camera.
+| motionResetMessage |  | The message to watch for to trigger motion resets.
+| doorbellTopic |       | The MQTT topic to watch for doorbell alerts. The topic (prefix/suffix) should be unique, it will be used to assign the doorbell message to the desired camera.
+| doorbellMessage |     | The message to watch for to trigger doorbell alerts. Will use the name of the camera if blank.
+
+## rekognition
+
+| Attributes | Required | Usage | Default | Options |
+|------------|----------|-------|---------|---------|
+| active     |          | Enables image detection. (AWS credentials nees to be setted up in config.json to use this feature!)
+| confidence |          | Minimum confidence that Amazon Rekognition image must have in the accuracy of the detected label.
+| labels     |          | Image label.
