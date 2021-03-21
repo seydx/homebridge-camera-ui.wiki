@@ -17,3 +17,12 @@ To install this utility on Unix, just follow the instructions found at [ffmpeg.o
 To check if ffmpeg is installed correctly and see a list of available commands try running the following command in the command line:
 
 `ffmpeg -help`
+
+
+## libfdk_aac (audio)
+
+If you want to listen to audio from the cameras in HomeKit, it is important that FFMpeg is compiled with **libfdk_aac**. 
+
+**ffmpeg-for-homebridge** comes with this ecnoder. But if you still have problems with the encoder, on the following page I wrote down the most important steps to reinstall FFMpeg with the encoder.
+
+https://gist.github.com/SeydX/1de76187a846f2281997de72866c3f6c
