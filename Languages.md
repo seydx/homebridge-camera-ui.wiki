@@ -63,6 +63,8 @@ This is structured as follows:
       "reset_btn_reset": "Reset",
       "reset_btn_close": "Close",
       "select_never": "Never",
+      "saved": "Saved!",
+      "error": "Error!",
       "subnavigation": {
         "profile": "Profile",
         "general": "General",
