@@ -21,3 +21,10 @@
 | port    |          | MQTT Port | 1883
 | username    |          | MQTT Username
 | password    |          | MQTT Password
+
+
+#### Camera
+
+The above part only enables MQTT and connects to your broker. The desired camera needs also to be configured.
+
+https://github.com/SeydX/homebridge-camera-ui/wiki/Cameras-Config#mqtt
