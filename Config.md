@@ -6,11 +6,9 @@ I recommend everyone to install the homebridge interface ([homebridge-config-ui-
 {
   "name": "CameraUI",
   "port": 3333,
-  "auth": "form",
   "theme": "auto",
   "language": "auto",
   "debug": true,
-  "reset": false,
   "mqtt": {
     "active": true,
     "host": "192.168.178.111",
@@ -28,11 +26,6 @@ I recommend everyone to install the homebridge interface ([homebridge-config-ui-
   },
   "options": {
     "videoProcessor": "ffmpeg"
-  },
-  "aws": {
-    "accessKeyId": "aswdfasdfsaswae",
-    "secretAccessKey": "DsZtNawer24352435asdfsdfsdop+CB4C5",
-    "region": "eu-central-1"
   },
   "cameras": [
     {
@@ -62,15 +55,6 @@ I recommend everyone to install the homebridge interface ([homebridge-config-ui-
         "motionMessage": "ON",
         "motionResetTopic": "sricam/motion",
         "motionResetMessage": "OFF"
-      },
-      "rekognition": {
-        "active": true,
-        "confidence": 90,
-        "labels": [
-          "Human",
-          "Face",
-          "Person"
-        ]
       }
     },
     {
@@ -100,9 +84,6 @@ I recommend everyone to install the homebridge interface ([homebridge-config-ui-
         "motionMessage": "ON",
         "motionResetTopic": "yicam_dome_keller/motion",
         "motionResetMessage": "OFF"
-      },
-      "rekognition": {
-        "active": false
       }
     }
   ],
