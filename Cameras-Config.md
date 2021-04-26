@@ -30,15 +30,6 @@
       "motionResetTopic": "sricam/motion",
       "motionResetMessage": "OFF"
     }
-    "rekognition": {
-      "active": true,
-      "confidence": 90,
-      "labels": [
-        "Human",
-        "Face",
-        "Person"
-      ]
-    }
   }
 ]
 ```
@@ -92,11 +83,3 @@
 | motionResetMessage |  | The message to watch for to trigger motion resets.
 | doorbellTopic |       | The MQTT topic to watch for doorbell alerts. The topic (prefix/suffix) should be unique, it will be used to assign the doorbell message to the desired camera.
 | doorbellMessage |     | The message to watch for to trigger doorbell alerts. Will use the name of the camera if blank.
-
-## rekognition
-
-| Attributes | Required | Usage | Default | Options |
-|------------|----------|-------|---------|---------|
-| active     |          | Enables image detection. (AWS credentials nees to be setted up in config.json to use this feature!)
-| confidence |          | Minimum confidence that Amazon Rekognition image must have in the accuracy of the detected label.
-| labels     |          | Image label.
