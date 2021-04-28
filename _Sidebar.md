@@ -24,3 +24,5 @@ Sidebar
 - [[Debug]]
 
 - [Tested Camera Configurations](https://sunoo.github.io/homebridge-camera-ffmpeg/configs/)
+
+- [[Test Upcoming Changes]]
