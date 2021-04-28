@@ -6,14 +6,10 @@
 "cameras": [
   {
     "name": "DLink One",
-    "manufacturer": "DLink",
-    "model": "DLink 123",
-    "serialNumber": "12345",
-    "firmwareRevision": "1.0",
     "motion": true,
     "doorbell": true,
     "switches": true,
-    "motionTimeout": 0,
+    "motionTimeout": 1,
     "videoConfig": {
       "source": "-i rtsp://192.168.178.1/onvif1",
       "maxWidth": 1280,
