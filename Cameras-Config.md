@@ -16,13 +16,10 @@
     "motionTimeout": 0,
     "videoConfig": {
       "source": "-i rtsp://192.168.178.1/onvif1",
-      "stillImageSource": "-i rtsp://192.168.178.1/onvif1",
-      "maxStreams": 2,
       "maxWidth": 1280,
       "maxHeight": 720,
       "maxFPS": 30,
-      "socketPort": 8100,
-      "debug": false
+      "socketPort": 8100
     },
     "mqtt": {
       "motionTopic": "sricam/motion",
