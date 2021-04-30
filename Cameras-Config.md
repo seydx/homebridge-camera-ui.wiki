@@ -40,7 +40,7 @@
 | switches |          | Enables dummy switches to trigger motion and/or doorbell, if either of those are enabled. When enabled there will be an additional switch that triggers the motion or doorbell event. | false | true/false 
 | motionTimeout |          | The number of seconds after triggering to reset the motion sensor. Set to 0 to disable resetting of motion trigger for MQTT or HTTP. | 1 
 | unbridge |          | Bridged cameras can cause slowdowns of the entire Homebridge instance. If unbridged, the camera will need to be added to HomeKit manually. | false | true/false
-| excludeSwitch |          | Exposes a 'at home' switch to HomeKit to enable/disable at home for the interface settings within HomeKit. | false | true/false 
+| excludeSwitch |          | Exposes a 'exclude' switch to HomeKit to exclude/include the camera from the interface settings within HomeKit. | false | true/false 
 
 
 ## videoConfig
