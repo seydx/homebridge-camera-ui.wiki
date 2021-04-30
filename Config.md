@@ -8,6 +8,7 @@ I recommend everyone to install the homebridge interface ([homebridge-config-ui-
   "port": 3333,
   "theme": "auto",
   "language": "auto",
+  "atHomeSwitch": true,
   "debug": true,
   "mqtt": {
     "active": true,
