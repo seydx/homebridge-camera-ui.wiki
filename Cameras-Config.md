@@ -14,8 +14,7 @@
       "source": "-i rtsp://192.168.178.1/onvif1",
       "maxWidth": 1280,
       "maxHeight": 720,
-      "maxFPS": 30,
-      "socketPort": 8100
+      "maxFPS": 30
     },
     "mqtt": {
       "motionTopic": "sricam/motion",
