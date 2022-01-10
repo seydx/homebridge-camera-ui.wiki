@@ -1,9 +1,11 @@
 ## Welcome
 
-Welcome to the **camera.ui** wiki!
+<img src="https://github.com/seydx/camera.ui/blob/master/images/logo.png" align="right" alt="camera.ui">
 
-<img src="https://github.com/SeydX/homebridge-camera-ui/blob/master/images/logo.png" align="right" alt="camera.ui">
+Welcome to the **homebridge-camera-ui** wiki!
 
-camera.ui is a homebridge plugin for RTSP cameras with motion detection support, a beautiful user interface to manage/watch streams and WebApp support. The user interface was adapted to all devices and has the special feature of looking like a native app on smartphones. It offers push notifications (if the user interface is running over SSL), can capture and save images/videos when motion is detected and offers a lot more.
+homebridge-camera-ui is a bridge between camera.ui and Homebridge to expose all your cameras to HomeKit and camera.ui.
 
-Next: [Installation](https://github.com/SeydX/homebridge-camera-ui/wiki/Installation)
+camera.ui is a NVR like Interface to control your RTSP capable cameras. It offers functions like motion detection, capture snapshot/video on movement, watch stream on all devices and even HomeKit is supported (with Homebridge as extension). It is a full PWA and offers also native push notifications (macOS / Windows / Android).
+
+That and much more! Have fun with camera.ui
