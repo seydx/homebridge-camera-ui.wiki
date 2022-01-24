@@ -1,13 +1,17 @@
 ## MQTT
 
+In this section you can enable the MQTT client and thus get motion messages from your camera through MQTT
+
 **Example:**
 
-```
+```json
 "mqtt": {
   "active": false,
   "tls": false,
   "host": "192.168.178.123",
-  "port": 1883
+  "port": 1883,
+  "username": "test",
+  "password": "test"
 }
 ```
 
