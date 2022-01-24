@@ -11,6 +11,8 @@ Sidebar
   - [[FTP Config]]
   - [[Cameras Config]]
 
+- [[HSV]]
+
 - [[SSL]]
 
 - [[FFmpeg]]
