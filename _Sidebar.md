@@ -11,13 +11,13 @@ Sidebar
   - [[FTP Config]]
   - [[Cameras Config]]
 
+- [[FAQ]]
+
 - [[HSV]]
 
 - [[SSL]]
 
 - [[FFmpeg]]
-
-- [[FAQ]]
 
 - [[Debug]]
 
