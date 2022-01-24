@@ -5,9 +5,10 @@ Sidebar
   - [[General Config]]
   - [[Options Config]]
   - [[SSL Config]]
+  - [[HTTP Config]]
   - [[SMTP Config]]
   - [[MQTT Config]]
-  - [[HTTP Config]]
+  - [[FTP Config]]
   - [[Cameras Config]]
 
 - [[Automation]]
