@@ -4,6 +4,7 @@ Sidebar
 - [[Config]]
   - [[General Config]]
   - [[Options Config]]
+  - [[SMTP Config]]
   - [[SSL Config]]
   - [[MQTT Config]]
   - [[HTTP Config]]
