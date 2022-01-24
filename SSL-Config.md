@@ -1,8 +1,10 @@
 ## SSL
 
+Here you can enter the path to your own SSL certificate and key. This makes camera.ui accessible via HTTPS and thus becomes a fully functional PWA.
+
 **Example:**
 
-```
+```json
 "ssl": {
   "active": false,
   "key": "/path/to/key/server.key",
