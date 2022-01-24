@@ -6,7 +6,7 @@ Here you can define the path to FFmpeg. If this block is not entered, then camer
 
 ```json
 "options": {
-  "videoProcessor": "ffmpeg"
+  "videoProcessor": "/path/to/my/ffmpeg"
 }
 ```
 
