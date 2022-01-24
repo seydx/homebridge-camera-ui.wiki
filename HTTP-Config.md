@@ -1,8 +1,20 @@
 ## HTTP
 
+Here the HTTP server can be activated to trigger or reset a movement by a simple call of a link.
+
+If the HTTP server is activated, a movement can be triggered by e.g. the following link:
+
+(Assuming the camera is simply called "Camera" in the config)
+
+`http://IP:HTTPPORT/motion?Camera`
+
+And reset via
+
+`http://IP:HTTPPORT/motion/reset?Camera`
+
 **Example:**
 
-```
+```json
 "http": {
   "active": false,
   "port": 7777,
