@@ -16,9 +16,9 @@ But this can be overridden here.
   ...
 },
 "smtp": {
-  "email": "My+Camera",
-  "from": "My+NVR",
-  "body": "My+Camera"
+  "email": "My Camera",
+  "from": "My NVR",
+  "body": "My Camera"
 }
 ```
 
