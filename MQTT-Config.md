@@ -31,4 +31,4 @@ In this section you can enable the MQTT client and thus get motion messages from
 
 The above part only enables MQTT and connects to your broker. The desired camera needs also to be configured.
 
-https://github.com/SeydX/homebridge-camera-ui/wiki/Cameras-Config#mqtt
+https://github.com/seydx/homebridge-camera-ui/wiki/Camera-MQTT-Config
