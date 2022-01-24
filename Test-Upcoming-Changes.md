@@ -1,6 +1,6 @@
 To install the test version:
 
-``sudo npm install -g --unsafe-perm homebridge-camera-ui@test``
+``sudo npm install -g --unsafe-perm homebridge-camera-ui@beta``
 
 Restart homebridge to take affect.
 
