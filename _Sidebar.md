@@ -2,7 +2,7 @@ Sidebar
 
 - [[Installation]]
 - [[Config]]
-  - [[Interface Config]]
+  - [[General Config]]
   - [[Options Config]]
   - [[SSL Config]]
   - [[MQTT Config]]
