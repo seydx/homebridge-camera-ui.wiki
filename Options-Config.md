@@ -10,7 +10,7 @@ Here you can define the path to FFmpeg. If this block is not entered, then camer
 }
 ```
 
-#### General
+#### Info
 
 | Attributes | Required | Usage | Default | Options |
 |------------|----------|-------|---------|---------|
