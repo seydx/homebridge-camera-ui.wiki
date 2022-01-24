@@ -15,7 +15,7 @@ In this section you can enable the MQTT client and thus get motion messages from
 }
 ```
 
-#### General
+#### Info
 
 | Attributes | Required | Usage | Default | Options |
 |------------|----------|-------|---------|---------|
