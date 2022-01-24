@@ -1,8 +1,10 @@
 ## Options
 
+Here you can define the path to FFmpeg. If this block is not entered, then camera.ui takes the FFmpeg version that is installed with it through `ffmpeg-for-homebridge`
+
 **Example:**
 
-```
+```json
 "options": {
   "videoProcessor": "ffmpeg"
 }
