@@ -31,6 +31,6 @@ E.g. if your camera is called "My Camera", then the email address must be "My+Ca
 
 If your camera is just called "Camera", then the email address is e.g. "Camera@blabla.com" and so on
 
-**Example Camera Settings**
+**Example Camera SMTP Settings**
 
-<img width="819" alt="Bildschirmfoto 2022-01-23 um 20 00 22" src="https://user-images.githubusercontent.com/34152761/150693729-fab70c3e-c7d1-4ed2-a9ca-5b90355c99f4.png">
+![SMTP Server](https://raw.githubusercontent.com/seydx/homebridge-camera-ui/master/images/wiki/smtp.png)
