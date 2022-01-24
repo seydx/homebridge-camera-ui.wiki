@@ -8,11 +8,15 @@ If the HTTP server is activated, a movement can be triggered by e.g. the followi
 
 `http://IP:HTTPPORT/motion?My%20Camera`
 
+Or if you want to trigger a doorbell
+
+`http://IP:HTTPPORT/doorbell?My%20Camera`
+
 And reset via
 
 `http://IP:HTTPPORT/motion/reset?My%20Camera`
 
-Note: Any spaces in the name must be replaced with `%20`
+_Note: Any spaces in the name must be replaced with `%20`_
 
 **Example:**
 
@@ -24,7 +28,7 @@ Note: Any spaces in the name must be replaced with `%20`
 }
 ```
 
-#### General
+#### Info
 
 | Attributes | Required | Usage | Default | Options |
 |------------|----------|-------|---------|---------|
