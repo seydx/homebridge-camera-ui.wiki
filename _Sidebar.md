@@ -10,6 +10,9 @@ Sidebar
   - [[MQTT Config]]
   - [[FTP Config]]
   - [[Cameras Config]]
+    - [[Camera SMTP Config]]
+    - [[Camera MQTT Config]]
+    - [[Camera Videoanalysis Config]]
 
 - [[FAQ]]
 
