@@ -12,7 +12,7 @@ Here you can enter the path to your own SSL certificate and key. This makes came
 }
 ```
 
-#### General
+#### Info
 
 | Attributes | Required | Usage | Default | Options |
 |------------|----------|-------|---------|---------|
