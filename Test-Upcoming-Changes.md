@@ -10,6 +10,6 @@ To revert back to the latest stable version:
 
 Restart homebridge to take affect.
 
-If you are currently running a test version of **camera.ui** you will receive an update notification in the UI (if you re using Homebridge Config UI X) when a stable build is released with the changes from test. You can safely update from test back to stable from within the UI.
+If you are currently running a test version of **homebridge-camera-ui** you will receive an update notification in the UI (if you re using Homebridge Config UI X) when a stable build is released with the changes from test. You can safely update from test back to stable from within the UI.
 
 If you are currently running on a test version and need to update to the latest test version, you will need to do so via the command line.
