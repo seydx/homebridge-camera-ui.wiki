@@ -1,5 +1,3 @@
-## Videoanalysis
-
 Videoanalysis provides the ability to natively detect motion in the stream through camera.ui
 
 Besides the other possibilities to detect motion (MQTT, SMTP, FTP or HTTP), videoanalysis may have a higher CPU load
